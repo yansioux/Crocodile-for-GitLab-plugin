@@ -2,6 +2,11 @@
 
 # Crocodile for GitLab Changelog
 
+## [2.12] - 21 December 2026
+### Added
+- Added the ability to search variables by value
+- Added a Happy New Year greeting dialog
+
 ## [2.11] - 01 November 2026
 ### Added
 - Added French language support (localization).
