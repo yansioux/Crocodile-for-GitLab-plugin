@@ -2,6 +2,12 @@
 
 # Crocodile for GitLab Changelog
 
+## [2.12.1] - 21 December 2026
+### Fixed
+- Replacing an expired PAT token with a newly generated one
+### Changed
+- Enabled dynamic plugin updates without requiring an IDE restart
+
 ## [2.12] - 21 December 2026
 ### Added
 - Added the ability to search variables by value
